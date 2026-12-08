@@ -3,6 +3,7 @@
         <access>public</access>
         <acls/>
         <active>false</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
         <annotation/>
         <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=368000,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>26000</authored_on_release_version>
@@ -158,6 +159,7 @@
         <order>101</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -242,6 +244,7 @@
         <order>100</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -326,6 +329,7 @@
         <order>100</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -415,6 +419,7 @@
     <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=9fc183d3dbd616103f9ad03cd39619e3"/>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=9fc183d3dbd616103f9ad03cd39619e3"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=9fc183d3dbd616103f9ad03cd39619e3"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_9fc183d3dbd616103f9ad03cd39619e3"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>changed_fields</element>
         <help/>
@@ -490,6 +495,7 @@
         <access>public</access>
         <acls/>
         <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
         <annotation/>
         <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>26000</authored_on_release_version>
@@ -594,6 +600,7 @@
         <order>101</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -678,6 +685,7 @@
         <order>100</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -762,6 +770,7 @@
         <order>100</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -851,6 +860,7 @@
     <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=a9338f17dbd616103f9ad03cd3961913"/>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=a9338f17dbd616103f9ad03cd3961913"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=a9338f17dbd616103f9ad03cd3961913"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_a9338f17dbd616103f9ad03cd3961913"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>current</element>
         <help/>
